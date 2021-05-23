@@ -16,7 +16,7 @@ A tech geek is interested in automating the cleaning tasks at home and looking a
 | ----- | --------- | ------- | ------------------------------ |
 |01| What kind of machine do you require? | I need a machine which can clean TV. | Function | 
 |02| How should the machine be? | The machine should be well versed in such a way that it should not make any scratches on the TV. | Objective |
-|03| What is the size of  tv? | My TV  is 32 inches. | constraints |
+|03| What is the size of  TV? | My TV  is 32 inches. | constraints |
 |04| Should the machine be lightweight or heavy? | It should be lightweight | Objective |
 |05| The machine must be small in size? | yes it must be small in size so that i can carry it easily. | Objective |
 |06| How much should the machine cost? | Maximum of 500. | Constraints |
