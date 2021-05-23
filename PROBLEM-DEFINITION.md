@@ -6,7 +6,7 @@
 |1|Pramukh MN|01fe20bee027|1719|
 |2|Siddappa koli|01fe20bee105|1730|
 |3|Vijayalakshmi|01fe20bee005|1750|
-|4|Sinchanna N|01fe20bee071|1758|
+|4|Sinchana N|01fe20bee071|1758|
 
 
 ## Need statement:
