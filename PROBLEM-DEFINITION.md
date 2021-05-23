@@ -29,7 +29,7 @@ A tech geek is interested in automating the cleaning tasks at home and looking a
 
 
 ## Problem Definition:
-Design a Wiping Machine which cleans  tv screens without making any scratches on it. It should be small in size and should be lightweight and easy to carry. The cost of the wiper machine should not exceed above 500, My tv is 32 inches so that the wiper machine should fit  the TV screens. The Machine should complete the work within 30 seconds and it should wipe 2 times in a day. The Machine should be automatic and rechargeable. It should be detachable from the screen,the parts of the wiper machine should be easily removable.
+Design a Wiping Machine which cleans  tv screens without making any scratches on it. It should be small in size and should be lightweight and easy to carry. The cost of the wiper machine should not exceed above 500, My tv is of 32 inches so that the wiper machine should fit  the TV screen. The Machine should complete the work within 30 seconds and it should wipe 2 times in a day. The Machine should be automatic and rechargeable. It should be detachable from the screen, the parts of the wiper machine should be easily removable.
 
 
  
