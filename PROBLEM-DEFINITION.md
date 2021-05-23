@@ -1,12 +1,12 @@
 
-## GUIDE NAME: Sanjeev K sir 
+## GUIDE NAME: Sanjeev K Sir 
 # Team 13 information
  | Sl.no | Name of the students | USN | Roll number|
  | ----- | -------------------- | --- | -----------|
 |1|Pramukh MN|01fe20bee027|1719|
- |2|Siddappa koli|01fe20bee105|1730|
-|3|vijayalakshmi|01fe20bee005|1750|
- |4|sinchanna N|01fe20bee071|1758|
+|2|Siddappa koli|01fe20bee105|1730|
+|3|Vijayalakshmi|01fe20bee005|1750|
+|4|Sinchanna N|01fe20bee071|1758|
 # PROBLEM DEFINITION
 
 ## Need statement:
