@@ -14,36 +14,27 @@ A tech geek is interested in automating the cleaning tasks at home and looking a
 
 ## TASK A : 
 ### Identify the users
- User 01 :PRAMUKH MN
+ User 01 : PRAMUKH MN
 
  User 02 : VIJAYALAKSHMI
 
  ## TASK B : 
 ### Frame the question and get answers from user
-| SL.NO | FRAME THE QUESTION AND ASK YOUR PARTNER | WRITE ANSWER | IS THE ANSWER IS AN OBJECTIVE / FUNCTION/CONSTARINTS |
+| SL.NO | FRAME THE QUESTION AND ASK YOUR PARTNER | WRITE ANSWER | IS THE ANSWER IS AN OBJECTIVE / FUNCTION / CONSTRAINTS |
 | ----- | --------------------------------------- | ------------ | ---------------------------------------------------- |
-| 01 | What kind of machine do you require? | I need a machine which can clean the TV Screen. | F |
-|02 | How many times will the machine wipe the TV in a day? | It depends on the dust accumulated on it. | F |
-| 03 | .What is the size of  tv? | My TV  is 32 inches | C |
-| 04 | What other features do you desire in a wiping machine? | It should be noise free, lightweight and portable. | O |
-| 05 | .What will be the work of the machine? | Wiping the screen of my tv | O |
-| 06 | How much can you pay for the machine? | It should be around 400 to 500 | C |
-| 07 | How will you clean the machine? | The parts of the machine should be removable so that I can clean the wiper | F |
-| 08 | what kind of screen do you like to clean with the wiper? | I need a  wiper which can clean the screen of the TV.(size of wiper can be adjusted) | F |
-| 09 | Should the wiper be  detachable? |  It should be detachable, So that I can clean  the Screen and use it again | O |
-|10 | The machine must be small in size? | yes it must be small in size so  that i can carry it easily | O |
-
- 
+| 01 | What kind of machine do you require? | I need a machine which can clean the TV Screen. | Function |
+| 02 | How many times will the machine wipe the TV in a day? | It depends on the dust accumulated on it. | Function |
+| 03 | What is the size of  tv? | My TV  is 32 inches. | Constraints |
+| 04 | What other features do you desire in a wiping machine? | It should be noise free, lightweight and portable. | Obejective |
+| 05 | What will be the work of the machine? | Wiping the screen of my tv. | Obejective |
+| 06 | How much can you pay for the machine? | It should be around 400 to 500. | Constraints |
+| 07 | How will you clean the machine? | The parts of the machine should be removable so that I can clean the wiper. | Function |
+| 08 | what kind of screen do you like to clean with the wiper? | I need a  wiper which can clean the screen of the TV.(size of wiper can be adjusted) | Function |
+| 09 | Should the wiper be  detachable? |  It should be detachable, So that I can clean  the Screen and use it again | Objective |
+| 10 | The machine must be small in size? | yes it must be small in size so  that i can carry it easily. | Objective |
 
 
-
-
-
-
-
-
-
-### Questions and Answers
+### Questions and Answers:
 | Sl.No | Questions | Answers | Objective/Function/constraints |
 | ----- | --------- | ------- | ------------------------------ |
 |01| What kind of machine do you require? | I need a machine which can clean TV. | Function | 
@@ -61,8 +52,8 @@ A tech geek is interested in automating the cleaning tasks at home and looking a
 
 
 ## Task C:
-   ### Combine objectives for user 01 and user 02 
-| Sl.No | List all objectives | User Name | Write ( Common, Unique, Contradictory ) |
+### Combine objectives for user 01 and user 02 
+| Sl.No | List all objectives | User Name | Write (Common, Unique, contradictory) |
 |-------|---------------------|-----------|-----------------------------------------|
 |1| It should be noise free, lightweight and portable| Viewer | Unique |
 |2| Wiping the screen of the TV| Viewer | Unique |
@@ -74,8 +65,8 @@ A tech geek is interested in automating the cleaning tasks at home and looking a
 |8| The machine should be well versed in such a way that it should not make any scratches on the TV screen | Client | Unique |
 
 ## Task D:
-###    Combine constraints for user 01 and user 02
-| Sl.No | List all constraints | User Name | Write ( Common, Unique, Contradictory ) |
+### Combine constraints for user 01 and user 02
+| Sl.No | List all constraints | User Name | Write (Common, Unique, Contradictory) |
 |-------|----------------------|-----------|-----------------------------------------|
 |1| The cost should be around Rs 400 to 500 | Viewer | Unique |
 |2| My TV screen is 32 inches | Viewer | Unique |
@@ -83,9 +74,9 @@ A tech geek is interested in automating the cleaning tasks at home and looking a
 |4| It should not take more than 30 seconds to wipe | Client | Unique |
 |5| It should wipe 2 times a day | Client | Unique |
 
-##  Task E:
-   ### Combine functions for user 01 and user 02
-| Sl.No | List all functions | User Name | Write ( Common, Unique, Contradictory ) |
+## Task E:
+### Combine functions for user 01 and user 02
+| Sl.No | List all functions | User Name | Write (Common, Unique, Contradictory) |
 |-------|--------------------|-----------|-----------------------------------------|
 |1| I need a machine which can clean the screen of my TV | Viewer | Unique |
 |2| It depends on the dust accumulated on it | Viewer | Unique |
