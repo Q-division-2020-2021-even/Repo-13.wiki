@@ -83,18 +83,20 @@ A tech geek is interested in automating the cleaning tasks at home and looking a
 |4| It should not take more than 30 seconds to wipe | Client | Unique |
 |5| It should wipe 2 times a day | Client | Unique |
 
+##  Task E:
+   ### Combine functions for user 01 and user 02
+| Sl.No | List all functions | User Name | Write ( Common, Unique, Contradictory ) |
+|-------|--------------------|-----------|-----------------------------------------|
+|1| I need a machine which can clean the screen of my TV | Viewer | Unique |
+|2| It depends on the dust accumulated on it | Viewer | Unique |
+|3| It should be detachable from the TV | Viewer | Unique |
+|4| I need a wiper which cleans the TV screen without making any scratch on it(size should be adjustable)| Viewer | Unique |
+|5| Along with wiping, it should even clean the dust | Client | Unique |
+|6| It should be automatic | Client | Unique |
+|7| It should be Rechargeable | Client | Unique |
 
-
-
-
-
-
-
-
-
-
-
-## Problem Definition:
+## Task F:
+### Problem Definition:
 Design a Wiping Machine which cleans  tv screens without making any scratches on it. It should be small in size and should be lightweight and easy to carry. The cost of the wiper machine should not exceed above 500, My tv is of 32 inches so that the wiper machine should fit  the TV screen. The Machine should complete the work within 30 seconds and it should wipe 2 times in a day. The Machine should be automatic and rechargeable. It should be detachable from the screen, the parts of the wiper machine should be easily removable.
 
 
