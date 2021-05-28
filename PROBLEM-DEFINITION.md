@@ -11,7 +11,39 @@
 
 ## Need statement:
 A tech geek is interested in automating the cleaning tasks at home and looking at mechatronic solutions like wiping the dust off  TV screen etc.
-### 1.1 Questions and answers
+
+## TASK A : 
+### Identify the users
+ User 01 :PRAMUKH MN
+
+ User 02 : VIJAYALAKSHMI
+
+ ## TASK B : 
+### Frame the question and get answers from user
+| SL.NO | FRAME THE QUESTION AND ASK YOUR PARTNER | WRITE ANSWER | IS THE ANSWER IS AN OBJECTIVE / FUNCTION/CONSTARINTS |
+| ----- | --------------------------------------- | ------------ | ---------------------------------------------------- |
+| 01 | What kind of machine do you require? | I need a machine which can clean the TV Screen. | F |
+|02 | How many times will the machine wipe the TV in a day? | It depends on the dust accumulated on it. | F |
+| 03 | .What is the size of  tv? | My TV  is 32 inches | C |
+| 04 | What other features do you desire in a wiping machine? | It should be noise free, lightweight and portable. | O |
+| 05 | .What will be the work of the machine? | Wiping the screen of my tv | O |
+| 06 | How much can you pay for the machine? | It should be around 400 to 500 | C |
+| 07 | How will you clean the machine? | The parts of the machine should be removable so that I can clean the wiper | F |
+| 08 | what kind of screen do you like to clean with the wiper? | I need a  wiper which can clean the screen of the TV.(size of wiper can be adjusted) | F |
+| 09 | Should the wiper be  detachable? |  It should be detachable, So that I can clean  the Screen and use it again | O |
+|10 | The machine must be small in size? | yes it must be small in size so  that i can carry it easily | O |
+
+ 
+
+
+
+
+
+
+
+
+
+### Questions and Answers
 | Sl.No | Questions | Answers | Objective/Function/constraints |
 | ----- | --------- | ------- | ------------------------------ |
 |01| What kind of machine do you require? | I need a machine which can clean TV. | Function | 
