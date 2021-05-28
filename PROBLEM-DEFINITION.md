@@ -60,6 +60,40 @@ A tech geek is interested in automating the cleaning tasks at home and looking a
 |12| How will you clean the machine? | The parts of the machine should be removable so that I can clean the wiper. | Function |
 
 
+## Task C:
+   ### Combine objectives for user 01 and user 02 
+| Sl.No | List all objectives | User Name | Write ( Common, Unique, Contradictory ) |
+|-------|---------------------|-----------|-----------------------------------------|
+|1| It should be noise free, lightweight and portable| Viewer | Unique |
+|2| Wiping the screen of the TV| Viewer | Unique |
+|3| I should be able to clean the wiper and use it again | Viewer | Unique |
+|4| It must be small in size so  that I can carry it  easily| Viewer | Unique |
+|5| It should be light weighted| Client | Common with 4 |
+|6| The machine should be able to clean my TV screen| Client | Unique |
+|7| It should be portable| Client | Common with 1 |
+|8| The machine should be well versed in such a way that it should not make any scratches on the TV screen | Client | Unique |
+
+## Task D:
+###    Combine constraints for user 01 and user 02
+| Sl.No | List all constraints | User Name | Write ( Common, Unique, Contradictory ) |
+|-------|----------------------|-----------|-----------------------------------------|
+|1| The cost should be around Rs 400 to 500 | Viewer | Unique |
+|2| My TV screen is 32 inches | Viewer | Unique |
+|3| The cost should be a maximum of 500/- Rs | Client | Common with 1 |
+|4| It should not take more than 30 seconds to wipe | Client | Unique |
+|5| It should wipe 2 times a day | Client | Unique |
+
+
+
+
+
+
+
+
+
+
+
+
 ## Problem Definition:
 Design a Wiping Machine which cleans  tv screens without making any scratches on it. It should be small in size and should be lightweight and easy to carry. The cost of the wiper machine should not exceed above 500, My tv is of 32 inches so that the wiper machine should fit  the TV screen. The Machine should complete the work within 30 seconds and it should wipe 2 times in a day. The Machine should be automatic and rechargeable. It should be detachable from the screen, the parts of the wiper machine should be easily removable.
 
