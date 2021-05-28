@@ -61,7 +61,7 @@ A tech geek is interested in automating the cleaning tasks at home and looking a
 |4| It must be small in size so  that I can carry it  easily.| Viewer | Unique |
 |5| It should be light weighted.| Client | Common with 4 |
 |6| The machine should be able to clean my TV screen.| Client | Unique |
-|7| It should be portable| Client.| Common with 1 |
+|7| It should be portable.| Client | Common with 1 |
 |8| The machine should be well versed in such a way that it should not make any scratches on the TV screen.| Client | Unique |
 
 ## Task D:
