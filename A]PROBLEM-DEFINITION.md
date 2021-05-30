@@ -18,7 +18,7 @@ A tech geek is interested in automating the cleaning tasks at home and looking a
 
  User 02 : VIJAYALAKSHMI
 
- ## TASK B : 
+ ## TASK B1 : 
 ### Frame the question and get answers from user
 | SL.NO | FRAME THE QUESTION AND ASK YOUR PARTNER | WRITE ANSWER | IS THE ANSWER IS AN OBJECTIVE / FUNCTION / CONSTRAINTS |
 | ----- | --------------------------------------- | ------------ | ------------------------------------------------------ |
@@ -33,8 +33,20 @@ A tech geek is interested in automating the cleaning tasks at home and looking a
 | 09 | Should the wiper be  detachable? |  It should be detachable, So that I can clean  the Screen and use it again | Objective |
 | 10 | The machine must be small in size? | yes it must be small in size so  that i can carry it easily. | Objective |
 
-
-
+## TASK B2:
+### Frame the question and get answers from user
+| SL.NO | FRAME THE QUESTION AND ASK YOUR PARTNER | WRITE ANSWER | IS THE ANSWER IS AN OBJECTIVE / FUNCTION / CONSTRAINTS |
+| ----- | --------------------------------------- | ------------ | ------------------------------------------------------ |
+| 01 |Should the machine be lightweight or heavy?        |  It should be lightweight     | O   |
+| 02 |  What other features do you want in the machine along with wiping?       |  Along with wiping, it should even clean the dust.      |   F |
+| 03 | The working of the machine should be automatic or manual?| It should be automatic      | F |
+| 04 |  How much should the machine cost?       | Maximum of 500/-      | C |
+| 05 |What should be the time taken by the machine to wipe the screen?        | It should not take more than 30seconds      |C  |
+| 06 | Machine should be fixed or portable?       |  It should be portable.       | O |
+| 07 | How should the machine be?|  The machine should be well versed in such a way that it should not make any scratches on the TV    |  0 |
+| 08 |How many times do you wipe the TV  per day?     |   It should be wiped 2 times per day |   C  |
+| 09 |   How much space should the machine occupy?|  It depends on the screen of the TV.   |  O  |
+| 10 |  Should the machine work on electricity or be rechargeable?   |  It should be Rechargeable   | F |
 
 ## Task C:
 ### Combine objectives for user 01 and user 02 
