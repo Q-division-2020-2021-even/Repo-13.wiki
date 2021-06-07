@@ -13,9 +13,6 @@
 
 # Function Tree
 
-| |
-
-
 # Morphological Chart
 
 |Sl No|Functions | Means 1 | Means 2 | Means 3 |
