@@ -29,7 +29,7 @@
 # Which means have you used in the concepts?
 |Sub functions| Concept 1| Concept 2 | Concept 3| Concept 4|
 |------------|----------|-----------|----------|----------|
-|Wiping Material| microfiber cloth| Microfiber cloth | Microfiber cloth|  
+|Wiping Material| microfiber cloth| Microfiber cloth | Microfiber cloth| Microfiber cloth | 
 |Batteries |primary batteries|- | Primary batteries| Secondary battery |
 | Motor |stepper motor| stepper motor | Stepper motor| Stepper motor |
 | Sensors |-| IR sensor |-| - |
