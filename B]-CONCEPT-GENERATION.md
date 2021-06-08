@@ -37,3 +37,24 @@
 | Switches |push switches| Slide | Slide | Toggle switch |
 |Indication |-| Led screen |-| led light |
 | Holder |plastic clamps| - | Clamps| - |
+
+# Pugh Chart
+| Design objectives | Weight |
+|-------------------|--------|
+| Safety | 9 |
+| Maintenance | 7 |
+| Cost | 5 |
+| Ease of use | 4 |
+| Space | 3 |
+
+| Design objectives | Weight | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
+|-------------------|--------|-----------|-----------|-----------|-----------|
+| Safety | 9 | 
+| Maintenance | 7 |
+| Cost | 5 |
+| Ease of use | 4 |
+| Space | 3 |
+| + Score |
+| -Score |
+| Total |
+
