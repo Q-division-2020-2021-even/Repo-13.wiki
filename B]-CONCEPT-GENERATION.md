@@ -29,11 +29,11 @@
 # Which means have you used in the concepts?
 |Sub functions| Concept 1| Concept 2 | Concept 3| Concept 4|
 |------------|----------|-----------|----------|----------|
-|Wiping Material| microfiber cloth| Microfiber cloth | 
-|Batteries |primary batteries|- |
-| Motor |stepper motor| stepper motor | 
-| Sensors |-| IR sensor |
-| Movement of machine |rack and pinion| fiber |
-| Switches |push switches| crank |
-|Indication |-| slide switch |
-| Holder |plastic clamps| LED screen |
+|Wiping Material| microfiber cloth| Microfiber cloth | Microfiber cloth| 
+|Batteries |primary batteries|- | Primary batteries|
+| Motor |stepper motor| stepper motor | Stepper motor|
+| Sensors |-| IR sensor | |
+| Movement of machine |rack and pinion| fiber | Fiber|
+| Switches |push switches| crank | Crank|
+|Indication |-| slide switch | |
+| Holder |plastic clamps| LED screen | Clamps|
