@@ -27,13 +27,13 @@
 |8| Holder | Plastic substitutes | Mechanical arm | Clamps |
 
 # Which means have you used in the concepts?
-|Subfunctions| Concept 1| Concept 2 | Concept 3| Concept 4|
+|Sub functions| Concept 1| Concept 2 | Concept 3| Concept 4|
 |------------|----------|-----------|----------|----------|
-|Wiping Material| 
-|Batteries |
-| Motor |
-| Sensors |
-| Movement of machine | 
-| Switches | 
-|Indication |
-| Holder |
+|Wiping Material| microfiber cloth|
+|Batteries |primary batteries|
+| Motor |stepper motor|
+| Sensors |-|
+| Movement of machine |rack and pinion| 
+| Switches |push switches|
+|Indication |-|
+| Holder |plastic clamps|
