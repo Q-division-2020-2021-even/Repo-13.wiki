@@ -12,6 +12,14 @@
 |8| | Apply pressure on screen |
 
 # Function Tree
+|WIPING|MOVEMENT|INDICATION|
+|------|--------|----------|
+|Hold on to TV| tv/wall  support| Machine on/off|
+|Apply pressure on screen |sense the path| Initiate wiping |
+|Do not damage |wiping movement | Process Completion |
+|Noise free |constant speed | Beep sound |
+|Clean tv screen|
+|Wipe twice on a single charge|
 
 # Morphological Chart
 
@@ -30,7 +38,7 @@
 |Sub functions| Concept 1| Concept 2 | Concept 3| Concept 4|
 |------------|----------|-----------|----------|----------|
 |Wiping Material| microfiber cloth| Microfiber cloth | Microfiber cloth| Microfiber cloth | 
-|Batteries |primary batteries|- | Primary batteries| Secondary battery |
+|Batteries |primary batteries| secondary batteries| Primary batteries| Secondary battery |
 | Motor |stepper motor| stepper motor | Stepper motor| Stepper motor |
 | Sensors |-| IR sensor |-| - |
 | Movement of machine |rack and pinion| crank | Fiber| Slider |
