@@ -24,7 +24,16 @@
 |5| Movement of machine | Wheels ![](https://5.imimg.com/data5/BW/IR/MY-4175811/nylocast-wheels-500x500.jpg) | Crank ![](https://i.ytimg.com/vi/P4dibgGDXCo/maxresdefault.jpg) | Sliders ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMKcgLtLMYa1pg0LFyxwjqT7hfiEeYlSAARQ&usqp=CAU) |
 |6| Switches | Push-button switch ![](https://www.robotshop.com/media/catalog/product/cache/image/1350x/9df78eab33525d08d6e5fb8d27136e95/s/f/sfe-12mm-push-button-switch_1.jpg) | Toggle switch ![](https://5.imimg.com/data5/SS/RG/AF/SELLER-6801709/toggle-switches-500x500.jpg) | Slide switch ![](https://5.imimg.com/data5/BF/GJ/KM/SELLER-2157667/ess-22g2545-slide-switch-500x500.jpg) |
 |7| Indication | Small LED lights ![](https://image.shutterstock.com/image-photo/set-five-colored-led-light-260nw-1201306084.jpg) | Buzzer ![](https://5.imimg.com/data5/FA/QQ/VB/SELLER-34678630/big-buzzer-with-small-enclosed-piezo-electronic-buzzer-alarm-95db-500x500.jpg) | LCD screen ![](https://elixirforum.com/uploads/default/7a5f6103b9a5a426b166a6747f231f50f6579baa) |
+|8| Holder | Plastic substitutes | Mechanical arm | Clamps |
 
-
-
-
+# Which means have you used in the concepts?
+|Subfunctions| Concept 1| Concept 2 | Concept 3| Concept 4|
+|------------|----------|-----------|----------|----------|
+|Wiping Material| 
+|Batteries |
+| Motor |
+| Sensors |
+| Movement of machine | 
+| Switches | 
+|Indication |
+| Holder |
