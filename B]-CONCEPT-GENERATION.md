@@ -17,13 +17,13 @@
 
 |Sl No |Functions | Means 1 | Means 2 | Means 3 |
 |------|----------| --------|---------|---------|
-|1| Wiping Material | Microfibre cloth ![Microfiber cloth](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwMk5xMDh73HkkapPioI9TtKxKChe6iF-s6g&usqp=CAU) | Sponge materials ![](https://4.imimg.com/data4/PX/YU/MY-24421001/detail_cellulose_sponge-500x500.gif) | Soft rubber ![](https://images.app.goo.gl/5AT1HDuq9bqXYCH17) |
-|2| Batteries | Primary batteries ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDU5A5gkik9_WJD_0iEw2rE9M5PQssl6glrw&usqp=CAU) | Secondary batteries ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHvXsvWIsMrpjRRFHLwvVb0ZQOEYXXpcDwSA&usqp=CAU) | Li-ion batteries![](https://images.app.goo.gl/WZKWsFhfGRQfwx58A) |
-|3| Motor | DC Motor ![](https://images.app.goo.gl/TeFsxxf5GHfKCwUs5) | Stepper motor![](https://images.app.goo.gl/xeRDJMrHNy83SbcJ9) | Induction motor  |
-|4| Sensors | Ultrasonic sensor | IR sensor | Proximity sensor |
-|5| Movement of machine | Wheels | Crank | Sliders |
-|6| Switches | Push-button switch | Toggle switch | Slide switch |
-|7| Indication | Small LED lights | Buzzer | LCD screen |
+|1| Wiping Material | Microfibre cloth ![Microfiber cloth](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwMk5xMDh73HkkapPioI9TtKxKChe6iF-s6g&usqp=CAU) | Sponge materials ![](https://4.imimg.com/data4/PX/YU/MY-24421001/detail_cellulose_sponge-500x500.gif) | Soft rubber ![](https://images-na.ssl-images-amazon.com/images/I/71IPRwrWucL._SX522_.jpg) |
+|2| Batteries | Primary batteries ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDU5A5gkik9_WJD_0iEw2rE9M5PQssl6glrw&usqp=CAU) | Secondary batteries ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHvXsvWIsMrpjRRFHLwvVb0ZQOEYXXpcDwSA&usqp=CAU) | Li-ion batteries ![](https://admin.acceleratingscience.com/materials/wp-content/uploads/sites/7/2018/11/li-ion20battery.jpg) |
+|3| Motor | DC Motor ![](https://5.imimg.com/data5/KA/HR/MY-8716310/rs-775-7000rpm-12v-dc-motor-500x500.jpeg) | Stepper motor ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1xAGoPK-My2rpkKzuaJXKWcTMhC393_gslxqRe-TImCugw4w2W3Oc0D0xtuiy2_Jq5kSI1wc&usqp=CAc) | Induction motor ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKC4aGSzJbq80vHsqgA1TuebH--_jT6QoDgQ&usqp=CAU) |
+|4| Sensors | Ultrasonic sensor ![](https://5.imimg.com/data5/QM/IE/MY-54265201/ultrasonic-sensor-500x500.jpg) | IR sensor ![](https://5.imimg.com/data5/WA/GS/MY-5726208/delta-plc-repair-service-500x500.jpg) | Proximity sensor ![](https://5.imimg.com/data5/NU/DJ/MY-73431267/sick-inductive-sensor-ime12-500x500.jpg) |
+|5| Movement of machine | Wheels ![](https://5.imimg.com/data5/BW/IR/MY-4175811/nylocast-wheels-500x500.jpg) | Crank ![](https://technologystudent.com/despro_flsh/new-crank2.gif) | Sliders ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMKcgLtLMYa1pg0LFyxwjqT7hfiEeYlSAARQ&usqp=CAU) |
+|6| Switches | Push-button switch ![](https://www.robotshop.com/media/catalog/product/cache/image/1350x/9df78eab33525d08d6e5fb8d27136e95/s/f/sfe-12mm-push-button-switch_1.jpg) | Toggle switch ![](https://5.imimg.com/data5/SS/RG/AF/SELLER-6801709/toggle-switches-500x500.jpg) | Slide switch ![](https://5.imimg.com/data5/BF/GJ/KM/SELLER-2157667/ess-22g2545-slide-switch-500x500.jpg) |
+|7| Indication | Small LED lights ![](https://image.shutterstock.com/image-photo/set-five-colored-led-light-260nw-1201306084.jpg) | Buzzer ![](https://5.imimg.com/data5/FA/QQ/VB/SELLER-34678630/big-buzzer-with-small-enclosed-piezo-electronic-buzzer-alarm-95db-500x500.jpg) | LCD screen ![](https://elixirforum.com/uploads/default/7a5f6103b9a5a426b166a6747f231f50f6579baa) |
 
 
 
