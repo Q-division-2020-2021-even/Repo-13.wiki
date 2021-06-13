@@ -57,12 +57,12 @@
 
 | Design objectives | Weight | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
 |-------------------|--------|-----------|-----------|-----------|-----------|
-| Safety | 9 | 
-| Maintenance | 7 |
-| Cost | 5 |
-| Ease of use | 4 |
-| Space | 3 |
-| + Score |
-| -Score |
-| Total |
+| Safety | 9 |      +   |   +  | Datum  |   ++ |
+| Maintenance | 7 | -   |   +  |  Datum   | + |
+| Cost | 5 |        -   |   -  |    Datum   |0  |
+| Ease of use | 4 |  +  |   +   |    Datum  |-    |
+| Space | 3 |        +  |    - |     Datum   |   -  |
+| + Score |    |  16      | 20     |      |     25 |
+| -Score |      |12       |    8   |     |   7 |
+| Total |      |  4 |       12     |    0  |    18 |
 
