@@ -41,7 +41,7 @@
 |Batteries |primary batteries| secondary batteries| Primary batteries| Primary battery |
 | Motor |stepper motor| stepper motor | Stepper motor| Stepper motor |
 | Sensors |-| IR sensor |-| - |
-| Movement of machine |rack and pinion| crank | Fiber| Slider |
+| Movement of machine |rack and pinion| crank | Crank | Slider |
 | Switches |push switches| Slide | Slide | Toggle switch |
 |Indication |-| Led screen |-| led light |
 | Holder |plastic clamps| - | Clamps| - |
