@@ -92,7 +92,7 @@ A tech geek is interested in automating the cleaning tasks at home and looking a
 |03| What is the size of  TV? | My TV  is 32 inches. | Constraint |
 |04| Should the machine be lightweight or heavy? | It should be lightweight | Objective |
 |05| The machine must be small in size? | yes it must be small in size so that I can carry it easily. | Objective |
-|06| How much should the machine cost? | Maximum of 500. | Constraint |
+|06| How much should the machine cost? | Maximum of 5000. | Constraint |
 |07| What should be the time taken by the machine to wipe the screen? | It should not take more than 30seconds. | Constraint |
 |08| How many times do you wipe the TV  per day? | It should be wiped 2 times per day. | Constraint |
 |09| The working of the machine should be automatic or manual? | It should be automatic. | Function |
