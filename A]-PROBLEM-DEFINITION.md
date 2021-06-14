@@ -27,7 +27,7 @@ A tech geek is interested in automating the cleaning tasks at home and looking a
 | 03 | What is the size of  tv? | My TV  is 32 inches. | Constraint |
 | 04 | What other features do you desire in a wiping machine? | It should be noise free, lightweight and portable. | Objective |
 | 05 | What will be the work of the machine? | Wiping the screen of my TV. | Objective |
-| 06 | How much can you pay for the machine? | It should be around 4000 to 5000. | Constraint |
+| 06 | How much can you pay for the machine? | It should be around  Rs 4000 to 5000. | Constraint |
 | 07 | How will you clean the machine? | The parts of the machine should be removable so that I can clean the wiper. | Function |
 | 08 | what kind of screen do you like to clean with the wiper? | I need a  wiper which can clean the screen of the TV.(size of wiper can be adjusted) | Function |
 | 09 | Should the wiper be  detachable? |  It should be detachable, So that I can clean  the Screen and use it again | Objective |
@@ -44,7 +44,7 @@ A tech geek is interested in automating the cleaning tasks at home and looking a
 | 05 |What should be the time taken by the machine to wipe the screen?        | It should not take more than 30seconds      |C  |
 | 06 | Machine should be fixed or portable?       |  It should be portable.       | O |
 | 07 | How should the machine be?|  The machine should be well versed in such a way that it should not make any scratches on the TV    |  0 |
-| 08 |How many times do you wipe the TV  per day?     |   It should be wiped 2 times per day |   C  |
+| 08 |How many times do you wipe the TV  per day?     |   as per the users wish|   C  |
 | 09 |   How much space should the machine occupy?|  It depends on the screen of the TV.   |  O  |
 | 10 |  Should the machine work on electricity or be rechargeable?   |  It should be Rechargeable   | F |
 
