@@ -51,7 +51,7 @@
 | Holder |Clamps| - | Clamps| Clamps |
 
 ## concept 1
-![sir 3](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/WhatsApp%20Image%202021-06-14%20at%203.53.56%20PM.jpeg)
+![sir 1](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/WhatsApp%20Image%202021-06-14%20at%2015.53.57.jpeg)
 ## concept 2
 ![sir4](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/concept%202%202.jpeg)
 ## concept 3
