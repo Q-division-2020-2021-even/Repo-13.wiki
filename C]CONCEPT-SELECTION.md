@@ -41,4 +41,4 @@
 | |Ease of use|+| Switch method |
 | |Space|-| Occupies lot of space |
 
-https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/Adobe%20Scan%2014%20Jun%202021.pdf
+
