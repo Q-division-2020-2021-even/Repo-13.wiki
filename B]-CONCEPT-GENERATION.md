@@ -35,6 +35,7 @@
 |8| Holder | Plastic substitutes ![](https://cdn.thomasnet.com/insights-images/embedded-images/7fc99bbb-339a-4cd2-995a-41bac4ad2633/d615886b-673c-484e-9d0c-3258778fac70/FullHD/plastic-substitutes.jpg) | Mechanical arm ![](https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/2c4000bd30abd1d5cc2cf179f11e90cb/large.jpg)| Clamps ![](https://images-eu.ssl-images-amazon.com/images/I/41LDi9sLh1L._SY300_SX300_QL70_ML2_.jpg) |
 
 
+
 # Which means have you used in the concepts?
 |Sub functions| Concept 1| Concept 2 | Concept 3| Concept 4|
 |------------|----------|-----------|----------|----------|
