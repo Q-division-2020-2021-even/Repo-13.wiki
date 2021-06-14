@@ -50,11 +50,11 @@
 |Indication |-| Led screen |-| led light |
 | Holder |Clamps| - | Clamps| Clamps |
 
-## concept 1
+## **Concept 1**
 ![sir 1](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/WhatsApp%20Image%202021-06-14%20at%2015.53.57.jpeg)
-## concept 2
+## **Concept 2**
 ![sir4](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/concept%202%202.jpeg)
-## concept 3
+## **Concept 3**
 ![sir2](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/WhatsApp%20Image%202021-06-14%20at%2014.47.51.jpeg)
-## concept 4
+## **Concept 4**
 ![sir 2](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/WhatsApp%20Image%202021-06-14%20at%2016.54.27.jpeg)
