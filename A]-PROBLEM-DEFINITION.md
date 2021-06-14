@@ -101,7 +101,7 @@ A tech geek is interested in automating the cleaning tasks at home and looking a
 |12| How will you clean the machine? | The parts of the machine should be removable so that I can clean the wiper. | Function |
 
 ### Problem Definition:
-Design a Wiping Machine for the Television Viewers which cleans TV screens without making any scratches on it. It should be small in size and should be lightweight and easy to carry. The cost of the wiper machine should not exceed above Rs 5000, My TV is of 32 inches so that the wiper machine should fit  the TV screen. The Machine should complete the work within 30 seconds and it should wipe 2 times in a day. The Machine should be automatic and rechargeable. It should be detachable from the screen, the parts of the wiper machine should be easily removable.
+Design a Wiping Machine for the Television Viewers which cleans TV screens without making any scratches on it. It should be small in size and should be lightweight and easy to carry. The cost of the wiper machine should not exceed above Rs 5000. The wiper machine should fit the TV screen of size 32 inches. The Machine should complete the work within 30 seconds and it should wipe 2 times in a day. The Machine should be automatic and rechargeable. It should be detachable from the screen, the parts of the wiper machine should be easily removable so as clean it.
 
 
  
