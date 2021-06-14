@@ -40,7 +40,7 @@ A tech geek is interested in automating the cleaning tasks at home and looking a
 | 01 |Should the machine be lightweight or heavy?        |  It should be lightweight     | O   |
 | 02 |  What other features do you want in the machine along with wiping?       |  Along with wiping, it should even clean the dust.      |   F |
 | 03 | The working of the machine should be automatic or manual?| It should be automatic      | F |
-| 04 |  How much should the machine cost?       | Maximum of 5000/-      | C |
+| 04 |  How much should the machine cost?       | Maximum of  Rs 5000/-      | C |
 | 05 |What should be the time taken by the machine to wipe the screen?        | It should not take more than 30seconds      |C  |
 | 06 | Machine should be fixed or portable?       |  It should be portable.       | O |
 | 07 | How should the machine be?|  The machine should be well versed in such a way that it should not make any scratches on the TV    |  0 |
@@ -69,7 +69,7 @@ A tech geek is interested in automating the cleaning tasks at home and looking a
 |2| My TV screen is 32 inches. | Viewer | Unique |
 |3| The cost should be a maximum of 5000/-Rs. | Client | Common with 1 |
 |4| It should not take more than 30 seconds to wipe. | Client | Unique |
-|5| It should wipe 2 times a day. | Client | Unique |
+|5| as per the users wish | Client | Unique |
 
 ## Task E:
 ### Combine functions for user 01 and user 02
@@ -92,16 +92,16 @@ A tech geek is interested in automating the cleaning tasks at home and looking a
 |03| What is the size of  TV? | My TV  is 32 inches. | Constraint |
 |04| Should the machine be lightweight or heavy? | It should be lightweight | Objective |
 |05| The machine must be small in size? | yes it must be small in size so that I can carry it easily. | Objective |
-|06| How much should the machine cost? | Maximum of 5000. | Constraint |
+|06| How much should the machine cost? | Maximum of Rs 5000. | Constraint |
 |07| What should be the time taken by the machine to wipe the screen? | It should not take more than 30seconds. | Constraint |
-|08| How many times do you wipe the TV  per day? | It should be wiped 2 times per day. | Constraint |
+|08| How many times do you wipe the TV  per day? | as per the the users wish | Constraint |
 |09| The working of the machine should be automatic or manual? | It should be automatic. | Function |
 |10| Should the machine work on electricity or be rechargeable? | It should be Rechargeable. | Function |
 |11| Should the wiper be  detachable? |  It should be detachable, So that I can clean  the Screen and use it again. | Function |
 |12| How will you clean the machine? | The parts of the machine should be removable so that I can clean the wiper. | Function |
 
 ### Problem Definition:
-Design a Wiping Machine for the Television Viewers which cleans TV screens without making any scratches on it. It should be small in size and should be lightweight and easy to carry. The cost of the wiper machine should not exceed above Rs 5000. The wiper machine should fit the TV screen of size 32 inches. The Machine should complete the work within 30 seconds and it should wipe 2 times in a day. The Machine should be automatic and rechargeable. It should be detachable from the screen, the parts of the wiper machine should be easily removable so as clean it.
+Design a Wiping Machine for the Television Viewers which cleans TV screens without making any scratches on it. It should be small in size and should be lightweight and easy to carry. The cost of the wiper machine should not exceed above Rs 5000. The wiper machine should fit the TV screen of size 32 inches. The Machine should complete the work within 30 seconds and it should wipe as per the users wish. The Machine should be automatic and rechargeable. It should be detachable from the screen, the parts of the wiper machine should be easily removable so as clean it.
 
 
  
