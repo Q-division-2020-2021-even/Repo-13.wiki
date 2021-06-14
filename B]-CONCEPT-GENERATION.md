@@ -34,6 +34,10 @@
 |7| Indication | Small LED lights ![](https://image.shutterstock.com/image-photo/set-five-colored-led-light-260nw-1201306084.jpg) | Buzzer ![](https://5.imimg.com/data5/FA/QQ/VB/SELLER-34678630/big-buzzer-with-small-enclosed-piezo-electronic-buzzer-alarm-95db-500x500.jpg) | LCD screen ![](https://elixirforum.com/uploads/default/7a5f6103b9a5a426b166a6747f231f50f6579baa) |
 |8| Holder | Plastic substitutes ![](https://cdn.thomasnet.com/insights-images/embedded-images/7fc99bbb-339a-4cd2-995a-41bac4ad2633/d615886b-673c-484e-9d0c-3258778fac70/FullHD/plastic-substitutes.jpg) | Mechanical arm ![](https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/2c4000bd30abd1d5cc2cf179f11e90cb/large.jpg)| Clamps ![](https://images-eu.ssl-images-amazon.com/images/I/41LDi9sLh1L._SY300_SX300_QL70_ML2_.jpg) |
 
+concept 1
+file:///C:/Users/Srinivas/Downloads/Adobe%20Scan%2014%20Jun%202021.pdf
+
+
 # Which means have you used in the concepts?
 |Sub functions| Concept 1| Concept 2 | Concept 3| Concept 4|
 |------------|----------|-----------|----------|----------|
