@@ -40,7 +40,7 @@ A tech geek is interested in automating the cleaning tasks at home and looking a
 | 01 |Should the machine be lightweight or heavy?        |  It should be lightweight     | O   |
 | 02 |  What other features do you want in the machine along with wiping?       |  Along with wiping, it should even clean the dust.      |   F |
 | 03 | The working of the machine should be automatic or manual?| It should be automatic      | F |
-| 04 |  How much should the machine cost?       | Maximum of 500/-      | C |
+| 04 |  How much should the machine cost?       | Maximum of 5000/-      | C |
 | 05 |What should be the time taken by the machine to wipe the screen?        | It should not take more than 30seconds      |C  |
 | 06 | Machine should be fixed or portable?       |  It should be portable.       | O |
 | 07 | How should the machine be?|  The machine should be well versed in such a way that it should not make any scratches on the TV    |  0 |
@@ -65,9 +65,9 @@ A tech geek is interested in automating the cleaning tasks at home and looking a
 ### Combine constraints for user 01 and user 02
 | Sl.No | List all constraints | User Name | Write (Common, Unique, Contradictory) |
 |-------|----------------------|-----------|-----------------------------------------|
-|1| The cost should be around Rs 400 to 500. | Viewer | Unique |
+|1| The cost should be around Rs 4000 to 5000. | Viewer | Unique |
 |2| My TV screen is 32 inches. | Viewer | Unique |
-|3| The cost should be a maximum of 500/-Rs. | Client | Common with 1 |
+|3| The cost should be a maximum of 5000/-Rs. | Client | Common with 1 |
 |4| It should not take more than 30 seconds to wipe. | Client | Unique |
 |5| It should wipe 2 times a day. | Client | Unique |
 
