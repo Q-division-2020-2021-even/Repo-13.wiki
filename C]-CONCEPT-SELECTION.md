@@ -9,14 +9,14 @@
 
 | Design objectives | Weight | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
 |-------------------|--------|-----------|-----------|-----------|-----------|
-| Safety | 9 |      +   |   +  | Datum  |   ++ |
-| Maintenance | 7 | -   |   +  |  Datum   | - |
-| Cost | 5 |        -   |   -  |    Datum   |+  |
-| Ease of use | 4 |  +  |   +   |    Datum  |+   |
-| Space | 3 |        +  |    - |     Datum   |   -  |
-| + Score |    |  16      | 20     |      |     27 |
-| -Score |      |12       |    8   |     |   10 |
-| Total |      |  4 |       12     |    0  |    17 |
+| Safety | 9 | + | + | Datum | ++ |
+| Maintenance | 7 | - | + | Datum | - |
+| Cost | 5 | - | - | Datum | + |
+| Ease of use | 4 | + | + | Datum | + |
+| Space | 3 | + | - | Datum | - |
+| + Score | | 16 | 20 | | 27 |
+| -Score | | 12 | 8 | | 10 |
+| Total | | 4 | 12 | 0 | 17 |
 
 | Design No. | Objective | Score Allocated | Justification for the score |  
 |------------|-----------|-----------------|-----------------------------|
