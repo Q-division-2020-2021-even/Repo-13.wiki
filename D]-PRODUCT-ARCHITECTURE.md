@@ -1,22 +1,22 @@
-## Final Concept
+# Final Concept
 ![sir 38](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/WhatsApp%20Image%202021-06-15%20at%2021.04.51.jpeg)
 
-## Function Clustering
+# Function Clustering
 | Holding the Components | Working of Cleaning components | Indication | Receiving the Inputs | 
 |----------------------- | ------------------------------ | ---------- | -------------------- |
 | Holding the Cleaning materials | Cleaning the TV screen | Indication of after completion of work | Initiating the power supply |
 | Holding the TV screen | Moving of Cleaning material |  | Movement of Cleaning material horizontally |
 |  |Replacing the Cleaning material |          
 
-## Subsystem List
-|SL.NO  | Subsystem |
-|-----  | --------- |
+# Subsystem List
+|SL.NO | Subsystem |
+|----- | --------- |
 | 01 | Holding unit |
 | 02 | Working unit |
 | 03 | Indicating unit | 
 | 04 | User input |
 
-## Interaction details between subsystems
+# Interaction details between subsystems
 | Holding unit | Working unit | Indication unit | User input unit |
 |------------- | ------------ |---------------- |---------------- |
 | Material interaction |![sir](https://image.pngaaa.com/919/888919-middle.png) | ![sir 3](https://banner2.cleanpng.com/20180328/qwe/kisspng-button-computer-icons-clip-art-wrong-5abc623ae5bf83.3714872515222953549411.jpg) | ![sir 4](https://image.pngaaa.com/919/888919-middle.png) |
