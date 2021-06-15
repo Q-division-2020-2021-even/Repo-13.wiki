@@ -4,7 +4,7 @@
 # Function Clustering
 | Holding the Components | Working of Cleaning components | Indication | Receiving the Inputs | 
 |----------------------- | ------------------------------ | ---------- | -------------------- |
-| Holding the Cleaning materials | Cleaning the TV screen | Indication of after completion of work | Initiating the power supply |
+| Holding the Cleaning materials | Cleaning the TV screen | Indication after completion of work | Initiating the power supply |
 | Holding the TV screen | Moving of Cleaning material |  | Movement of Cleaning material horizontally |
 |  |Replacing the Cleaning material |          
 
