@@ -1,4 +1,5 @@
-![sirr](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/WhatsApp%20Image%202021-06-14%20at%2016.54.27.jpeg)
+## Final Concept
+![sir 38](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/WhatsApp%20Image%202021-06-15%20at%2021.04.51.jpeg)
 ## Function clustering
 | Holding the components | Working of cleaning components     | indication| Receiving the inputs | 
 |----------------------- | ------------------------------     | --------- | -------------------- |
