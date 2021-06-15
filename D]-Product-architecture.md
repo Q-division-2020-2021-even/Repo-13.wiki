@@ -1,1 +1,14 @@
-c
+![sirr](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/WhatsApp%20Image%202021-06-14%20at%2016.54.27.jpeg)
+## Function clustering
+| Holding the components | Working of cleaning components     | indication| Receiving the inputs | 
+|----------------------- | ------------------------------     | --------- | -------------------- |
+| Holding the cleaning materials |Cleaning the TV screen | indication of after completion of work | Inisiting the power supply |
+| Holding the TV screen | Moving of cleaning material |  | Movement of cleaning material horizontally |
+|  |Replacing the cleaning material |          
+## SUBSYSTEM LIST 
+|SL.NO  | Subsystem |
+|-----  | --------- |
+| 01 |Holding unit |
+| 02 |Working unit |
+| 03 |Indicating unit | 
+| 04 |User input |
