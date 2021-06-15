@@ -15,7 +15,7 @@
 ## Interaction details between sub systems
 |Holding unit | Working unit |Indication unit |User input unit |
 |------------ | ------------ |--------------- |--------------- |
-|Material interaction |![sir 2](https://image.pngaaa.com/919/888919-middle.png)
+|Material interaction |
 |Data interaction |
 | Spatial interaction |
 
