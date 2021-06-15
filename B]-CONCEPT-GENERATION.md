@@ -44,9 +44,9 @@
 |Wiping Material| microfiber cloth| Microfiber cloth | Microfiber cloth| Microfiber cloth | 
 |Batteries |primary batteries| secondary batteries| Primary batteries| Primary battery |
 | Motor |stepper motor| stepper motor | Stepper motor| Stepper motor |
-| Sensors |-| IR sensor |-| - |
+| Sensors |-| IR sensor |-| IR sensor |
 | Movement of machine |rack and pinion| crank | Crank | Slider |
-| Switches |push switches| Slide | Push button | Toggle switch |
+| Switches |push switches| Slide | Push button | Push button switch |
 |Indication |-| Led screen |-| led light |
 | Holder |Clamps| - | Clamps| Clamps |
 
