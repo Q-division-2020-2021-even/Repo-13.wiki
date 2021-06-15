@@ -2,7 +2,7 @@
 ## Function clustering
 | Holding the components | Working of cleaning components     | indication| Receiving the inputs | 
 |----------------------- | ------------------------------     | --------- | -------------------- |
-| Holding the cleaning materials |Cleaning the TV screen | indication of after completion of work | Inisiting the power supply |
+| Holding the cleaning materials |Cleaning the TV screen | indication of after completion of work | Initiating the power supply |
 | Holding the TV screen | Moving of cleaning material |  | Movement of cleaning material horizontally |
 |  |Replacing the cleaning material |          
 ## SUBSYSTEM LIST 
