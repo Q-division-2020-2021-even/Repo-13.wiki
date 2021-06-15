@@ -18,3 +18,21 @@
 |Material interaction |
 |Data interaction |
 | Spatial interaction |
+
+|Working unit | Holding unit |Indication unit |User input unit |
+|------------ | ------------ |--------------- |--------------- |
+|Material interaction |
+|Data interaction |
+| Spatial interaction |
+
+|Indication unit | Holding unit |Working unit |User input unit |
+|------------ | ------------ |--------------- |--------------- |
+|Material interaction |
+|Data interaction |
+| Spatial interaction |
+
+|User input unit | Holding unit |Working unit |indication unit |
+|------------ | ------------ |--------------- |--------------- |
+|Material interaction |
+|Data interaction |
+| Spatial interaction |
