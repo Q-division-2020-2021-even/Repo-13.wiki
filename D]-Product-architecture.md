@@ -12,3 +12,9 @@
 | 02 |Working unit |
 | 03 |Indicating unit | 
 | 04 |User input |
+## Interaction details between sub systems
+|Holding unit | Working unit |Indication unit |User input unit |
+|------------ | ------------ |--------------- |--------------- |
+|Material interaction |
+|Data interaction |
+| Spatial interaction |
