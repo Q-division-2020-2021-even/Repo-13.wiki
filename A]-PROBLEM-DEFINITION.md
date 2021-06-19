@@ -1,14 +1,3 @@
-
-## GUIDE NAME: Sanjeev K Sir. 
-# Team 13 information
-| Sl.no | Name of the students | USN | Roll number|
-| ----- | -------------------- | --- | -----------|
-|1|Pramukh MN|01fe20bee027|1719|
-|2|Siddappa koli|01fe20bee105|1730|
-|3|Vijayalakshmi|01fe20bee005|1750|
-|4|Sinchana N|01fe20bee071|1758|
-
-
 ## Need statement:
 A tech geek is interested in automating the cleaning tasks at home and looking at mechatronic solutions like wiping the dust off laptop screen, TV screen etc.
 
