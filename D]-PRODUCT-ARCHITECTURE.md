@@ -18,10 +18,12 @@
 # Interaction details between subsystems
 |Frame unit | Wiping unit |
 |---------- | ----------- | 
-| Material interaction |
+| Material interaction |![sir5](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/WhatsApp%20Image%202021-06-20%20at%2011.04.57%20AM%20(1).jpeg)
 | Data interaction |![sir4](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/WhatsApp%20Image%202021-06-20%20at%2011.04.57%20AM.jpeg)
-| Spatial interaction |
+| Spatial interaction |![sir6](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/WhatsApp%20Image%202021-06-20%20at%2011.04.57%20AM%20(1).jpeg)
+
 | Wiping unit |Frame unit |
+|------------ |---------- |
 | Material interaction | ![sir4](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/WhatsApp%20Image%202021-06-20%20at%2011.04.57%20AM.jpeg)
-| Data interaction |
-| Spatial interaction |
+| Data interaction |![sir7](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/WhatsApp%20Image%202021-06-20%20at%2011.04.57%20AM%20(1).jpeg)
+| Spatial interaction |![sir8](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/WhatsApp%20Image%202021-06-20%20at%2011.04.57%20AM%20(1).jpeg)
