@@ -19,9 +19,9 @@
 |Frame unit | Wiping unit |
 |---------- | ----------- | 
 | Material interaction |
-| Data interaction |
+| Data interaction |![sir4](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/WhatsApp%20Image%202021-06-20%20at%2011.04.57%20AM.jpeg)
 | Spatial interaction |
 | Wiping unit |Frame unit |
-| Material interaction | 
+| Material interaction | ![sir4](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/WhatsApp%20Image%202021-06-20%20at%2011.04.57%20AM.jpeg)
 | Data interaction |
 | Spatial interaction |
