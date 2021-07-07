@@ -1,0 +1,11 @@
+|SL.NO|PARTS NAME |MATERIALS WITH WHICH PART MADE UP OF | DESCRIPTION ABOUT PART |QUANTITY REQUIRED |
+|-----|-----------|------------------------------------ | ---------------------- |----------------- | 
+| 01 |Stepper motor | | | 1|
+| 02 | support for system | Fibber| 34* 3 inches[L*B]|1|
+| 03 | Belt |Rubber | 64inches |1 |
+| 04 | Nuts |Metal | Used for handling belt |4 |
+| 05 | Rod | Metal | 32inches |2|
+| 06 |Blade |Plastic | 21*3inches | 1 |
+| 08 |
+| 09 |
+| 10 |
