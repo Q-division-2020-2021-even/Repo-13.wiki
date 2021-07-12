@@ -7,7 +7,7 @@
 
 Total mass of the components (m) = 1010.145 grams
                                  
-                                 = 1.01 kg
+                                   = 1.01 kg
 
 Force exerted by the components (F) = m*g
                                     
@@ -15,7 +15,7 @@ Force exerted by the components (F) = m*g
   
 Torque (T) = m*r
  
-           = 1.01 kg * 1.27 cm
+            = 1.01 kg * 1.27 cm
 
            = 1.28 kg-cm
 
