@@ -1,4 +1,5 @@
-# Wiping Machine:
+# Team Info
+## Wiping Machine:
 ## Guide Name : Sanjeev K Sir.
 # Team 13 Information
 | Sl.No | Name of the Student | Roll.No | USN |
