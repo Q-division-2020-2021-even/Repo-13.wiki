@@ -6,10 +6,10 @@
 | 04 | Nuts |Metal | Used for handling belt |4 |
 | 05 | Rod | Metal | 32inches |2|
 | 06 |Blade |Plastic | 21*3inches | 1 |
-| 08 |Battery |metal combinations | 64.5mmx20mm |  1 |
-| 09 |LED |-|0.02inx0.028inx0.01in|1|
-| 10 |ARDUINO |-|68.6mmx53.4mm|1|
-|11|ULTRA SONIC DISTANCE SENSOR |-|-|2|
-|12|IR SENSOR |-|-|1|
-|13|
+| 07 |Battery |metal combinations | 64.5mmx20mm |  1 |
+| 08 |LED |-|0.02inx0.028inx0.01in|1|
+| 09 |ARDUINO |-|68.6mmx53.4mm|1|
+|10|ULTRA SONIC DISTANCE SENSOR |-|-|2|
+|11|IR SENSOR |-|-|1|
+|12|
 
