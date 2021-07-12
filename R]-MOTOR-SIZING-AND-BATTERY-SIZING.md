@@ -14,6 +14,7 @@ Force exerted by the components (F) = m*g
 Torque (T) = m*r
  = 1.01 kg * 1.27 cm
  = 1.28 kg-cm
+
 A DC motor with torque 2 kg-cm and 60 rpm is required.
 
 
