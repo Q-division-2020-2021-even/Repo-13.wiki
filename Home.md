@@ -1,7 +1,6 @@
 # Team Info
-## Wiping Machine:
-## Guide Name : Sanjeev K Sir.
-# Team 13 Information
+## GUIDE NAME: Sanjeev K
+## NEED STATEMENT: Wiping Machine
 | Sl.No | Name of the Student | Roll.No | USN |
 |-------|---------------------|---------|-----|
 | 1 | Pramukh M N | 1719 | 01fe20bee027 |
