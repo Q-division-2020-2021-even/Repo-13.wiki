@@ -12,6 +12,4 @@
 |11|ULTRA SONIC DISTANCE SENSOR |-|-|2|
 |12|IR SENSOR |-|-|1|
 |13|
-|14|
-|15|
-|16|
+
