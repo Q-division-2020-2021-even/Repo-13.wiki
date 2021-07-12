@@ -11,9 +11,15 @@ Total mass of the components (m) = 1010.145 grams
 Force exerted by the components (F) = m*g
                                     = 9.898 N
   
-Torque (T) = F*r
-           = 9.898 N * 0.00635 m
-           = 0.0628 N-m
+Torque (T) = m*r
+ = 1.01 kg * 1.27 cm
+ = 1.28 kg-cm
+A DC motor with torque 2 kg-cm and 60 rpm is required.
 
 
 # Battery sizing
+
+|Sl.no| Components | Quantity | Current | Voltage |
+|-----|------------|----------|---------|---------|
+|1| DC motor| 
+|2|
