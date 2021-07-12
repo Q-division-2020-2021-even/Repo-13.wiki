@@ -1,4 +1,4 @@
-# Team 13 Info
+# TEAM 13 Info
 ## GUIDE NAME: Sanjeev K
 ## NEED STATEMENT: Wiping Machine
 | Sl.No | Name of the Student | Roll.No | USN |
