@@ -1,1 +1,1 @@
-![SIR10](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/Screenshot%20(104).png)
+![w](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/circuit%20isolation.jpeg)
