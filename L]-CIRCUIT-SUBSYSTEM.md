@@ -1,2 +1,2 @@
-![SIR9](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/WhatsApp%20Image%201%20THINKER%20CAD.jpeg)
-![SIR9](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/WhatsApp%20Image%202%20THINKER%20CAD.jpeg)
+![k](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/circuit%201.jpeg)
+![l](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/circuit%202.jpeg)
