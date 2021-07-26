@@ -53,7 +53,7 @@
 ## **Concept 1**
 ![Concept 1](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/Concept%201.jpeg?raw=true)
 ## **Concept 2**
-![sir4](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/concept%202%202.jpeg)
+![Concept 2](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/Concept%202.jpeg?raw=true)
 ## **Concept 3**
 ![sir2](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/WhatsApp%20Image%202021-06-14%20at%2014.47.51.jpeg)
 ## **Concept 4**
