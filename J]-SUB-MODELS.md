@@ -19,3 +19,4 @@
 ![Belt axle](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/Belt%20axle.PNG?raw=true)
 ![Blade](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/Blade.PNG?raw=true)
 ![Slider](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/Slider.PNG?raw=true)
+![Switch](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/Switch.PNG?raw=true)
