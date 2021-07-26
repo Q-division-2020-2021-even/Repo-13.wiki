@@ -1,5 +1,5 @@
 # Final Concept
-![sir 38](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/WhatsApp%20Image%202021-06-21%20at%2011.52.45.jpeg)
+![Concept 4](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/Concept%204.jpeg?raw=true)
 
 # Function Clustering
 | Holding the Components | Working of Cleaning components | Indication | Receiving the Inputs | 
