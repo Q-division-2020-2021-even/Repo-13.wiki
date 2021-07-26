@@ -10,3 +10,4 @@
 ![c](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/WhatsApp%20Image%20model%209.jpeg)
 ![j](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/WhatsApp%20Image%20model%2010.jpeg)
 ![d](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/WhatsApp%20Image%20model%2011.jpeg)
+![Battery](https://github.com/Q-division-2020-2021-even/Repo-13/blob/main/Battery.PNG?raw=true)
